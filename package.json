@@ -22,6 +22,6 @@
   },
   "devDependencies": {
     "terser": "^5.37.0",
-    "tsup": "^8.3.5"
+    "tsup": "^9.0.0"
   }
 }
